@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+      The instrumented test runs against a test Application that implements
+      SessionServiceHost, so the on-device SessionService (declared in the main
+      library manifest, merged here) can resolve its coordinator + scope.
+    -->
+    <application
+        android:name="com.paranormalwriter.feature.session.SessionTestApp"
+        tools:replace="android:name" />
+
+</manifest>

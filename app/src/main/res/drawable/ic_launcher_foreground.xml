@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Old-school quill, ParaKit palette: a mint feather (radial mint→navy glow)
+         angled across the icon, writing a mint ink stroke at the nib. -->
+
+    <!-- Feather vane — crescent leaf, mint radial glow. -->
+    <path android:pathData="M80,24 C92,42 80,64 48,76 C56,56 62,40 80,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="70"
+                android:centerY="34"
+                android:gradientRadius="58"
+                android:startColor="#FF7CF7C7"
+                android:endColor="#FF0B1626" />
+        </aapt:attr>
+    </path>
+
+    <!-- Rachis (shaft) running down the spine to the nib. -->
+    <path
+        android:strokeColor="#FF06111F"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M80,24 L40,80" />
+
+    <!-- Barbs — dark separations across the vane for feather texture. -->
+    <path
+        android:strokeColor="#CC06111F"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M74,33 L64,41 M69,43 L58,51 M63,53 L53,59" />
+
+    <!-- Nib — small mint point at the writing tip. -->
+    <path
+        android:fillColor="#FF8AF8CD"
+        android:pathData="M40,80 l8,-3 l-3,9 z" />
+
+    <!-- The ink stroke being written — mint, the app's signature. -->
+    <path
+        android:strokeColor="#FF7CF7C7"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M28,90 C35,85 43,93 51,89 C57,86 64,91 72,87" />
+</vector>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Suite navy so the launcher icon reads as part of the Paranormal suite. -->
+    <color name="ic_launcher_background">#06111F</color>
+</resources>

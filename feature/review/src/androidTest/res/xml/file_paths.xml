@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- The share launcher writes the text/JSON to cacheDir/exports and reads the
+         Drawing PNGs from cacheDir/captures; expose all of cacheDir + filesDir. -->
+    <cache-path name="cache" path="." />
+    <files-path name="files" path="." />
+</paths>

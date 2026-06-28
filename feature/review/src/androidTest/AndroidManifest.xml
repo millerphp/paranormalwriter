@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      androidTest-only FileProvider so SessionShareLauncherInstrumentedTest can
+      expose share artifacts under the test APK's own authority
+      (`${applicationId}.fileprovider`). In the real app this provider is declared
+      in the app manifest; the library itself must NOT declare it (it would clash
+      when merged into the app), so it lives here in the test source set only.
+    -->
+    <application>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

@@ -1,0 +1,15 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+# Raw WordNet source is a local build input; the derived asset is committed instead (ADR 015).
+tools/wordnet-src/
+# google-10000-english frequency list is a local build input (ADR 016); the derived
+# asset is committed instead. Its license is bundled with the app's assets.
+tools/google-10000-english.txt
+tools/google-10000-english-LICENSE.md

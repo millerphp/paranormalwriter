@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Platform Material theme avoids pulling an XML theme dependency; the UI
+         itself is Compose Material 3 (ADR 012). -->
+    <style name="Theme.ParanormalWriter" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

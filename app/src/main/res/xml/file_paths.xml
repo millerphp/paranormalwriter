@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider paths for sharing the export bundle + Drawing PNGs (F-005). -->
+<paths>
+    <!-- Exported summary text + JSON written to cacheDir/exports. -->
+    <cache-path name="exports" path="exports/" />
+    <!-- Session Drawing PNGs under filesDir/captures. -->
+    <files-path name="captures" path="captures/" />
+</paths>
